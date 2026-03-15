@@ -1,8 +1,8 @@
 import grades
 
 # Student Identity Configuration
-LAST_NAME = "Madrigal"        # Replace with your surname
-STUDENT_ID = "TUPM-24-1234"   # Replace with your ID
+LAST_NAME = "Bohol"        # Replace with your surname
+STUDENT_ID = "TUPM-25-0683"   # Replace with your ID
 
 SEED_DIGIT = int(STUDENT_ID[-1])
 ID_SUM = sum(int(d) for d in STUDENT_ID if d.isdigit())
